@@ -148,9 +148,8 @@ CGPA: 6.87/10
 
 📧 Email: pavankumargunuru@gmail.com
 
-💼 LinkedIn: Add Your LinkedIn URL
+💼 LinkedIn: [Sai Pavan Kumar Gunuru](https://www.linkedin.com/in/sai-pavan-kumar-gunuru-84977925b/)
 
-💻 GitHub: Add Your GitHub URL
 
 ---
 
